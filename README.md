@@ -15,6 +15,6 @@ Publish from the `main` branch root. URL:
 
 ## Before App Store submission
 
-- Replace the GitHub Issues support channel with a dedicated support email or add one alongside it.
+- Support email: `hithot2008@gmail.com`; GitHub Issues remains a secondary channel.
 - Confirm the privacy text still matches the shipping build.
 - Use `privacy.html` and `support.html` in App Store Connect.
