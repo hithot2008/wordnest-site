@@ -9,7 +9,7 @@ Public static support and privacy pages for **WordNest Spelling Bee**.
 
 ## GitHub Pages
 
-Publish from the `main` branch root. URL:
+Publish from the `main` branch root. Language switch is client-side (`lang.js`) and remembers the choice in localStorage. URL:
 
 `https://hithot2008.github.io/wordnest-site/`
 

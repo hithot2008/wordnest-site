@@ -3,57 +3,84 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Support — WordNest Spelling Bee</title>
-<meta name="description" content="Support and FAQ for WordNest Spelling Bee.">
+<title data-zh="支援 — WordNest Spelling Bee" data-en="Support — WordNest Spelling Bee">支援 — WordNest Spelling Bee</title>
+<meta name="description" data-zh="WordNest Spelling Bee 的支援與常見問題。" data-en="Support and FAQ for WordNest Spelling Bee." content="WordNest Spelling Bee support">
 <link rel="stylesheet" href="styles.css">
+<script defer src="lang.js"></script>
 </head>
-<body>
+<body class="lang-zh">
 <header class="site">
   <div class="wrap">
     <a class="brand" href="index.html"><span class="mark">W</span> WordNest</a>
-    <nav class="site">
-      <a class="always" href="support.html">Support</a>
-      <a href="privacy.html">Privacy</a>
-    </nav>
+    <div class="header-actions">
+      <nav class="site" aria-label="Main">
+        <a class="always" href="support.html"><span class="lang-zh">支援</span><span class="lang-en">Support</span></a>
+        <a href="privacy.html"><span class="lang-zh">隱私</span><span class="lang-en">Privacy</span></a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button class="lang-btn" type="button" data-set-lang="zh" aria-pressed="true">中</button>
+        <button class="lang-btn" type="button" data-set-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
   </div>
 </header>
 
 <main class="page wrap">
-  <div class="eyebrow">WordNest Spelling Bee</div>
-  <h1>Support</h1>
-  <p class="lede">實用問題、回報方式與裝置需求。Support is available in Chinese and English.</p>
+  <div class="lang-zh">
+    <div class="eyebrow">WORDNEST SPELLING BEE</div>
+    <h1>支援</h1>
+    <p class="lede">實用問題、回報方式與裝置需求。支援信箱：<a href="mailto:hithot2008@gmail.com">hithot2008@gmail.com</a>。</p>
 
-  <section class="section">
-    <h2>聯絡支援</h2>
-    <p>主要支援信箱：<a href="mailto:hithot2008@gmail.com">hithot2008@gmail.com</a>。你也可以到公開 issue 區回報：<a href="https://github.com/hithot2008/wordnest-site/issues">WordNest support issues</a>。請勿在公開 issue 張貼個人資料、購買收據或帳號資訊。</p>
-    <p>回報時請提供：裝置型號、iOS／iPadOS／macOS 版本、WordNest 版本、問題發生步驟，以及需要的話一張截圖。</p>
-    <p>Email <a href="mailto:hithot2008@gmail.com">hithot2008@gmail.com</a> for support. You can also open an issue at <a href="https://github.com/hithot2008/wordnest-site/issues">WordNest support issues</a>. Do not post personal information, receipts or account details in a public issue.</p>
-  </section>
+    <section class="section">
+      <h2>聯絡支援</h2>
+      <p>請寄信到 <a href="mailto:hithot2008@gmail.com">hithot2008@gmail.com</a>。你也可以到公開 issue 區回報：<a href="https://github.com/hithot2008/wordnest-site/issues">WordNest support issues</a>。請勿在公開 issue 張貼個人資料、購買收據或帳號資訊。</p>
+      <p>回報時請提供：裝置型號、iOS／iPadOS／macOS 版本、WordNest 版本、問題發生步驟，以及需要的話一張截圖。</p>
+    </section>
 
-  <section class="section">
-    <h2>常見問題</h2>
-    <div class="faq">
-      <details><summary>WordNest 需要網路嗎？</summary><p>不需要。字庫隨 App 內建，練習與測驗可離線使用。</p></details>
-      <details><summary>需要建立帳號嗎？</summary><p>不需要。沒有帳號、廣告、訂閱或 App 內購買。</p></details>
-      <details><summary>學習進度在哪裡？</summary><p>進度只儲存在你的裝置本機。刪除 App 會一併移除本機進度。</p></details>
-      <details><summary>如何清除進度？</summary><p>開啟 Settings → Progress → Clear local progress。</p></details>
-      <details><summary>Smart Review 10 是什麼？</summary><p>依照你最近使用的分類或年級範圍，挑選 10 個最需要複習的單字；每個範圍至少出現一次，並不包含你沒有選的級別。</p></details>
-      <details><summary>可以退款嗎？</summary><p>退款由 Apple 處理，請使用 Apple 的「回報問題」流程：<a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>。</p></details>
-      <details><summary>支援哪些裝置？</summary><p>iPhone、iPad（iOS／iPadOS 16 以上）與 macOS 13 以上的 Mac。</p></details>
-    </div>
-  </section>
+    <section class="section">
+      <h2>常見問題</h2>
+      <div class="faq">
+        <details><summary>WordNest 需要網路嗎？</summary><p>不需要。字庫隨 App 內建，練習與測驗可離線使用。</p></details>
+        <details><summary>需要建立帳號嗎？</summary><p>不需要。沒有帳號、廣告、訂閱或 App 內購買。</p></details>
+        <details><summary>學習進度在哪裡？</summary><p>進度只儲存在你的裝置本機。刪除 App 會一併移除本機進度。</p></details>
+        <details><summary>如何清除進度？</summary><p>開啟 Settings → Progress → Clear local progress。</p></details>
+        <details><summary>Smart Review 10 是什麼？</summary><p>依照你最近使用的分類或年級範圍，挑選 10 個最需要複習的單字；每個範圍至少出現一次，並不包含你沒有選的級別。</p></details>
+        <details><summary>可以退款嗎？</summary><p>退款由 Apple 處理，請使用 Apple 的「回報問題」流程：<a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>。</p></details>
+        <details><summary>支援哪些裝置？</summary><p>iPhone、iPad（iOS／iPadOS 16 以上）與 macOS 13 以上的 Mac。</p></details>
+      </div>
+    </section>
+  </div>
 
-  <section class="lang">
-    <h2>English</h2>
-    <p>WordNest works offline. The word bank is bundled with the app; no account, ads, subscription or in-app purchase is required. Progress is stored locally and is removed when the app is deleted.</p>
-    <p>To reset progress, open Settings → Progress → Clear local progress. Refunds are handled by Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. For anything else, open a support issue.</p>
-  </section>
+  <div class="lang-en">
+    <div class="eyebrow">WORDNEST SPELLING BEE</div>
+    <h1>Support</h1>
+    <p class="lede">Answers, reporting steps and device requirements. Support email: <a href="mailto:hithot2008@gmail.com">hithot2008@gmail.com</a>.</p>
+
+    <section class="section">
+      <h2>Contact support</h2>
+      <p>Email <a href="mailto:hithot2008@gmail.com">hithot2008@gmail.com</a>. You can also open an issue at <a href="https://github.com/hithot2008/wordnest-site/issues">WordNest support issues</a>. Do not post personal information, receipts or account details in a public issue.</p>
+      <p>Include your device model, iOS/iPadOS/macOS version, WordNest version, steps to reproduce and a screenshot if useful.</p>
+    </section>
+
+    <section class="section">
+      <h2>FAQ</h2>
+      <div class="faq">
+        <details><summary>Does WordNest need internet?</summary><p>No. The word bank is bundled and practice and quizzes work offline.</p></details>
+        <details><summary>Do I need an account?</summary><p>No. There is no account, advertising, subscription or in-app purchase.</p></details>
+        <details><summary>Where is my progress?</summary><p>Progress is stored locally on your device. Deleting the app removes it.</p></details>
+        <details><summary>How do I clear progress?</summary><p>Open Settings → Progress → Clear local progress.</p></details>
+        <details><summary>What is Smart Review 10?</summary><p>It picks ten words from your recent category or grade scope, with at least one from each level and no levels you did not choose.</p></details>
+        <details><summary>Can I get a refund?</summary><p>Refunds are handled by Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p></details>
+        <details><summary>Which devices are supported?</summary><p>iPhone and iPad on iOS/iPadOS 16 or later, and Mac on macOS 13 or later.</p></details>
+      </div>
+    </section>
+  </div>
 </main>
 
 <footer class="site">
   <div class="wrap">
     <span>© 2026 WordNest Spelling Bee</span>
-    <span><a href="index.html">Home</a> · <a href="privacy.html">Privacy</a></span>
+    <span><a href="index.html"><span class="lang-zh">首頁</span><span class="lang-en">Home</span></a> · <a href="privacy.html"><span class="lang-zh">隱私</span><span class="lang-en">Privacy</span></a></span>
   </div>
 </footer>
 </body>
